@@ -9,7 +9,7 @@ from sys import argv
 from re import search
 from colorama import Fore
 import asyncio, argparse
-argument_parser = argparse.ArgumentParser(description='A tool for reporting telegram channels by t.me/mr3rf1', add_help=False)
+argument_parser = argparse.ArgumentParser(description='A tool for reporting telegram channels by t.me/itzshauryaxd', add_help=False)
 argument_parser.add_argument('-an', '--add-number', help='Add a new account')
 argument_parser.add_argument('-r', '--run', help='To get count and run', type=int)
 argument_parser.add_argument('-t', '--target', help='Enter target', type=str)
@@ -129,6 +129,6 @@ elif command_line_args.add_number == None and command_line_args.run == None and 
                          |_|
      github.com/e811-py
 {Fore.YELLOW}-----------------------------------------------{Fore.RESET}
- a tool for reporting telegram channels by @Mr3rf1
+ a tool for reporting telegram channels by @ItzShauryaxD
  use --help to see help: python3 {argv[0]} --help
     """)
