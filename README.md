@@ -37,8 +37,8 @@ python3 reper.py
 ```bash
 sudo apt update && sudo apt upgrade
 sudo apt install python3 python3-pip git -y
-git clone https://github.com/Mr3rf1/TelReper
-cd TelReper
+git clone https://github.com/shauryateam/Reporter
+cd Reporter
 pip3 install telethon colorama
 python3 reper.py
 ```
